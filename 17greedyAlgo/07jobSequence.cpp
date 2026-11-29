@@ -32,7 +32,7 @@ int main(){
     jobs[2]=make_pair(1,40);
     jobs[3]=make_pair(1,30);
 
-    cout<<"MAXIMUM PROFIT IS "<<maxProfit(jobs,n)<<endl;
+    cout<<"MAXIMUM PROFIT FROM JOBS: "<<maxProfit(jobs,n)<<endl;
 
     return 0;
 }
